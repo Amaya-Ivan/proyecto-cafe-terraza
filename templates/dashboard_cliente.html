@@ -1,0 +1,15 @@
+{% extends "dashboard.html" %}
+
+{% block content %}
+<div class="dashboard-container">
+    <h1>Bienvenido {{ user.username }}</h1>
+
+    <h2>Menú</h2>
+    <div id="menu-productos-container"></div>
+
+    <h2>Mis Pedidos</h2>
+    <button id="crear-pedido-btn" class="btn">Hacer Pedido</button>
+    <div id="tabla-pedidos-container"></div>
+</div>
+<script src="{{ url_for('static', filename='js/script_cliente.js') }}"></script>
+{% endblock %}
